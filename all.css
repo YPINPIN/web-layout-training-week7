@@ -1,0 +1,194 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color-100: #f5fee7;
+  --primary-color-200: #e8fec5;
+  --primary-color-300: #c0fa73;
+  --primary-color-400: #57a203;
+  --primary-color-500: #477a11;
+  --neutral-color-100: #f8f9fa;
+  --neutral-color-200: #e9ecef;
+  --neutral-color-300: #dee2e6;
+  --neutral-color-400: #ced4da;
+  --neutral-color-500: #adb5bd;
+  --neutral-color-600: #6c757d;
+  --neutral-color-700: #495057;
+  --neutral-color-800: #343a40;
+  --neutral-color-900: #212529;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+body {
+  font-family: 'Noto Sans TC', sans-serif;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  color: var(--neutral-color-900);
+  overflow-x: hidden;
+}
+
+.header {
+  padding: 151px 0;
+  color: white;
+  text-align: center;
+
+  background-image: url(https://raw.githubusercontent.com/hexschool/2022-web-layout-training/refs/heads/main/2025-week1/hero.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.header-title,
+.header-subtitle {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+.header-title {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.header-subtitle {
+  font-size: 28px;
+}
+
+.container {
+  max-width: 856px;
+  margin: 0 auto;
+}
+
+.main {
+  padding: 64px 0;
+}
+
+.slogan {
+  background-color: var(--primary-color-100);
+  padding: 32px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.slogan-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  color: var(--primary-color-400);
+  margin-bottom: 12px;
+}
+
+.slogan-text:not(:last-child) {
+  margin-bottom: 4px;
+}
+
+[class^='section-'] {
+  padding: 48px 0;
+  border-bottom: 1px solid var(--neutral-color-300);
+}
+
+[class^='section-'] h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  margin-bottom: 24px;
+}
+
+[class^='section-'] h3 {
+  color: var(--primary-color-400);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+}
+
+.info-img {
+  margin: 0 -110px 24px;
+}
+
+.info-text:not(:last-child) {
+  margin-bottom: 16px;
+}
+
+.history-item:not(:last-child) {
+  margin-bottom: 12px;
+}
+
+.history-dot {
+  font-size: 24px;
+  line-height: 1;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.history-text {
+  margin-left: 8px;
+  padding-left: 8px;
+  border-left: 1px solid var(--neutral-color-900);
+}
+
+.concept-item {
+  padding: 0 12px;
+  border-left: 3px solid var(--neutral-color-300);
+}
+
+.concept-item:not(:last-child) {
+  margin-bottom: 12px;
+}
+
+.story-item {
+  padding: 8px 0;
+}
+
+.story-link {
+  text-decoration: none;
+  color: var(--primary-color-400);
+}
+
+.story-link:hover {
+  color: var(--primary-color-500);
+}
+
+.story-link:hover .story-text {
+  border-bottom-color: var(--primary-color-500);
+}
+
+.story-icon {
+  margin-right: 8px;
+  font-size: 20px;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.story-text {
+  display: inline-block;
+  font-weight: 500;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--primary-color-400);
+}
+
+.footer {
+  padding: 64px 0;
+  text-align: center;
+  background-color: var(--neutral-color-100);
+}
+
+.footer-text {
+  color: var(--neutral-color-600);
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+
+.footer-text:not(:last-child) {
+  margin-bottom: 4px;
+}
